@@ -43,7 +43,7 @@
 
     <div class="card-row">
       <input type="submit" [disabled]="this.form.invalid" value="Calcular" class="calcularBtn btn">
-      <input type="reset" value="Limpar" class="limparBtn">
+      <input type="reset" value="Limpar" class="limparBtn" (click)="reset()">
     </div>
   </form>
 

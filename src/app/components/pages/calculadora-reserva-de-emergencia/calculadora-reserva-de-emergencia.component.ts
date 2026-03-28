@@ -51,4 +51,8 @@ export class CalculadoraReservaDeEmergenciaComponent implements OnInit {
       ).calcular();
     }
   }
+
+  reset() {
+    this.isSubmitted = false;
+  }
 }

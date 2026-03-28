@@ -33,8 +33,9 @@ export class ReservaDeEmergenciaFormula implements Formula<ReservaType> {
       reservaDeEmergencia = this.custoFixo * reservaMeses;
     }
 
-    const tempoReservaEmergencia = Math.ceil(reservaDeEmergencia / this.economiaMensal);
-    const valorGuardado = Math.round((this.economiaMensal / this.salario) * 100);
+    const economiaMensalReais = this.salario * (this.economiaMensal / 100);
+    const tempoReservaEmergencia = Math.ceil(reservaDeEmergencia / economiaMensalReais);
+    const valorGuardado = this.economiaMensal;
 
     return {
       profissao: this.profissao,

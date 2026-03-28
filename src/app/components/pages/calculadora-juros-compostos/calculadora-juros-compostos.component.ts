@@ -60,4 +60,8 @@ export class CalculadoraJurosCompostosComponent implements OnInit {
       ).calcular();
     }
   }
+
+  reset() {
+    this.isSubmitted = false;
+  }
 }

@@ -66,7 +66,10 @@ export class CalculadoraPrecoTetoComponent {
         this.form.controls['dividendosAno2'].value,
         this.form.controls['dividendosAno3'].value,
       ).calcular();
-      console.warn(this.precoTeto)
     }
+  }
+
+  reset() {
+    this.isSubmitted = false;
   }
 }
